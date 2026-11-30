@@ -10,7 +10,7 @@
 ### ●	System - Windows 7 or higher, 1 GB RAM.
 
 ## PROCEDURE:
-### For X-Axis Assembly
+### For X,Y,Z-Axis Assembly
 ###   1.	Select X-Axis Assembly from the visible list.
 ###   2.	All the parts related to X-Axis will be shown on the screen.
 ###   3.	Select the parts in sequence in which they are shown.
@@ -18,21 +18,11 @@
 ###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
 ###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
 
-## For Y-Axis Assembly
-###   1.	Select Y-Axis Assembly from the visible list.
-###   2.	All the parts related to Y-Axis will be shown on the screen.
-###   3.	Select the parts in sequence in which they are shown.
-###   4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
-###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+<img width="948" height="817" alt="image" src="https://github.com/user-attachments/assets/7b195d6e-fc5f-4ed9-8cb7-60e8d04d7d49" />
 
-## For Z-Axis Assembly
-###   1.	Select Z-Axis Assembly from the visible list.
-###   2.	All the parts related to Z-Axis will be shown on the screen.
-###   3.	Select the parts in sequence in which they are shown.
-###   4.	When the first part is selected then it will open in the blank space in the left side of the screen.
-###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
-###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+<img width="630" height="800" alt="image" src="https://github.com/user-attachments/assets/6e1a8027-3db5-4d25-a74d-cdb95365f916" />
+
+<img width="655" height="582" alt="image" src="https://github.com/user-attachments/assets/3a046c1f-e4c4-46b6-9d29-e4c60b56c7c7" />
 
 ## For Complete-Axis Assembly
 ###   1.	Select Complete-Axis Assembly from the visible list.
@@ -41,6 +31,8 @@
 ###   4.	When the first part is selected then it will open in the blank space in the left side of the screen.
 ###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
 ###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+
+<img width="467" height="651" alt="image" src="https://github.com/user-attachments/assets/209ae1d1-95b6-43e7-891f-b592439a1f69" />
 
 ## Playing with Axes
 ###   1.	Move the x-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the x-axis assembly.
